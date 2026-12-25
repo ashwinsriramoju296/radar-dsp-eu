@@ -1,45 +1,11 @@
-GNU Radio Radar Toolbox
-========
+# Radar DSP EU
 
-**Install guide**
-Change to any folder in your home directory and enter following commands in your terminal.
+[![EU open source fork](https://img.shields.io/badge/EU%20open%20source-fork-blue)](EU-REBRAND.md) [![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-green)](LICENSE)
 
-`git clone https://github.com/kit-cel/gr-radar.git` // clone this repository
-`cd gr-radar/`
-`mkdir build` // make build folder
-`cd build/`
-`cmake ../` // build makefiles
-`make` // build toolbox
+Radar DSP EU is the EU-branded, fully open-source fork of [gr-radar](https://github.com/kit-cel/gr-radar), a GNU Radio radar signal processing toolbox.
 
-Some testcases use huge buffer sizes. Therefore you have to increse the maximum size of a single shared memory segment. Run following line to fix that. Additionally the script configures some USRP stuff. All changes will be resetted after reboot.
+- Upstream behaviour is kept: all blocks, flags and public APIs are unchanged.
+- Licence and author credits stay as upstream.
+- Rebrand notes: [EU-REBRAND.md](EU-REBRAND.md).
 
-`sudo ./../examples/setup/setup_core`
-
-Now you can run all testcases and install the toolbox. If `ctest` responds with '100% tests passed' the toolbox should be build correctly.
-
-`ctest` // run tests
-`sudo make install` // install toolbox
-
-**Development progress blog**
-https://grradar.wordpress.com/
-
-**Documentation**
-For full documentation build the toolbox and open `build/docs/doxygen/html/index.html` in any web browser.
-
-
-**Development platform**
-GNU Radio maint-3.10
-UHD 3.15
-Ubuntu 22.04
-
-**Dependencies**
-Qt 5.10.1
-Qwt 6.1.0
-python-matplotlib
-
-
-Qt and Qwt should be installed with GNU Radio. python-matplotlib is included in some testcases.
-
-**Contact**
-Stefan Wunsch
-stefan.wunsch[at]student.kit.edu
+Upstream: https://github.com/kit-cel/gr-radar
