@@ -10,7 +10,7 @@
 # Project setup
 ########################################################################
 cmake_minimum_required(VERSION 3.8)
-project(gr-radar CXX C)
+project(radar-dsp-eu CXX C)
 enable_testing()
 
 # Install to PyBOMBS target prefix if defined
@@ -159,4 +159,3 @@ configure_package_config_file(
     ${CMAKE_CURRENT_BINARY_DIR}/cmake/Modules/${target}Config.cmake
     INSTALL_DESTINATION ${GR_CMAKE_DIR}
 )
-
